@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors Example</title>
+  <style>
+   
+    p {
+      color: darkslategray;
+      font-family: Arial, sans-serif;
+    }
+
+   
+    #header {
+      background-color: navy;
+      color: white;
+      padding: 15px;
+    }
+
+    
+    .btn-primary {
+      background-color: royalblue;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+    }
+
+    input[type="text"] {       
+      border: 2px solid gray;
+      padding: 8px;
+    }
+
+    a:hover {                  
+      color: red;
+      text-decoration: underline;
+    }
+
+    div > p {               
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="header">
+    <h1>Welcome to CSS Selectors</h1>
+  </header>
+
+ 
+  <p>This is a regular paragraph styled by the element selector.</p>
+
+
+  <div>
+    <p>This paragraph is bold because it is a direct child of a div.</p>
+  </div>
+
+ 
+  <button class="btn-primary">Click Me</button>
+
+  <br><br>
+
+  
+  <input type="text" placeholder="Type something here...">
+
+  <br><br>
+
+ 
+  <a href="#">Hover over this link to see the effect</a>
+
+</body>
+</html>
